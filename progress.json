@@ -1,0 +1,15 @@
+{
+    "mistakes": {
+        "Loops in Python": 1,
+        "Data Structures": 1,
+        "to promote ragging.": 1,
+        "VERIFICATION": 1,
+        "Assign a key value to all vertices in the input graph. Initialize all key values as INFINITE.": 1,
+        "ASSISTANT PROFESSOR": 1,
+        "c) Update key value of all adjacent vertices of u. To update the key values, iterate through all": 1,
+        "The graph in which at least one node is not reachable from a node is known as a disconnected": 1,
+        "in spanning tree all the nodes of a graph are included and because it is connected then there must be": 1,
+        "In a weighted graph, a minimum spanning tree is a spanning tree that has minimum weight that all": 1,
+        "FUTURE ENHANCEMENT": 1
+    }
+}
